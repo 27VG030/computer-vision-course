@@ -1,0 +1,29 @@
+# Ignore data folders
+data/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.py[cod]
+*.pyo
+*.pyd
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# VS Code / PyCharm
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+
+# Large data files, only if not required
+*.zip
+*.tar.gz
