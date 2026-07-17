@@ -27,3 +27,16 @@ env/
 # Large data files, only if not required
 *.zip
 *.tar.gz
+
+
+wandb/
+logs/
+results/
+models/
+checkpoints/
+
+
+
+
+
+
